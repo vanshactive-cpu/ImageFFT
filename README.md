@@ -27,7 +27,7 @@ This project demonstrates how to apply **2D FFT on images** to analyze and filte
 1. Clone the repository
 2. Install dependencies: python -m pip install -r requirements.txt
 3. Run the program:
-```bash
+
 python image_fft.py
 
 
